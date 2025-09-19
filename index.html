@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Definiowanie kotwicy w konkretnym miejscu strony</title>
+    <meta name="keywords" content="HTML5, kotwica, osyłacz, link, hiperłącze" />
+    <meta name="description" content="Przykład definiowania kotwicy w konkretnym miejscu strony" />
+    <meta name="author" content="imię i nazwisko" />
+    <meta name="robots" content="all" />
+</head>
+<body>
+    <h1>Jak definiujemy kotwice na stronie:</h1>
+
+    <section>
+        <h2><a name="a_top"></a>Tutaj zdefiniowaliśmy kotwicę o nazwie <i>a_top</i></h2>
+        <p><a href="#a_bottom">To jest link do kotwicy dolnej</a></p>
+
+        <figure>
+            <img src="Kotwica1.jpg" alt="Kotwica czerwona" />
+            <figcaption>Rysunek 1. Kotwica czerwona</figcaption>
+        </figure>
+    </section>
+
+    <section>
+        <p>
+            Definiowanie kotwicy w konkretnym miejscu dokumentu HTML<br />
+            i wskazanie tej kotwicy w linku do tego dokumentu,<br />
+            spowoduje po jego otwarciu, przewinięcie<br />
+            tak aby wiersz zawierający kotwicę znajdował się jak najbliżej górnej krawędzi okna przeglądarki.<br />
+            Aby było to przejrzyste dodamy dwa rysunki kotwic oraz linie puste,<br />
+            a następnie, zdefiniujemy dwie kotwice.
+        </p>
+    </section>
+
+    <section>
+        <h2><a name="a_bottom"></a>Tutaj została zdefiniowana kotwica o nazwie <i>a_bottom</i></h2>
+        <p><a href="#a_top">To jest link do kotwicy górnej</a></p>
+
+        <figure>
+            <img src="Kotwica2.jpg" alt="Kotwica szara" />
+            <figcaption>Rysunek 1. Kotwica szara</figcaption>
+        </figure>
+    </section>
+</body>
+</html>
